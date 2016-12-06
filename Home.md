@@ -4,10 +4,10 @@
 
 ## Libraries Needed
 
-### Python Reddit Api Wrapper(PRAW)
+* Python Reddit Api Wrapper(PRAW)
 This is the library needed to access reddit's api.
 `sudo pip install praw`
 
-### SimpleJson
+* SimpleJson
 This is a json library allowing the ability to read and write to json files, it is needed to access your OAuth keys for the bot as when the bot is first run it reads in from the key directory.
 `sudo pip install simplejson`
